@@ -6,7 +6,7 @@ This example demonstrates how to use the LSM6DSO part driver with STM32CubeMX2 o
 
 # Update history
 
-<label for="collapse-v-1-1-0" aria-hidden="true">**1.1.0 / 21-July-2026**</label>
+<label for="collapse-v-1-2-0" aria-hidden="true">**1.2.0 / 09-September-2026**</label>
 <div>
 
 
@@ -14,7 +14,7 @@ This example demonstrates how to use the LSM6DSO part driver with STM32CubeMX2 o
 
 ### Maintenance release
 
-+Update the LSM6DSO datalog_i2c example for STM32CubeMX2 v1.1.0.
+Update the LSM6DSO datalog_i2c example for driver v1.2.0.
 
 ## Known limitations
 

@@ -78,7 +78,7 @@ app_status_t app_process(void)
   app_status_t return_status = EXEC_STATUS_ERROR;
 
   /* LSM6DSO device 0: get the acceleration value and print it */
-  if (lsm6dso_drv_acc_getaxes(pLsm6dso0, &accData) != 0)
+  if (lsm6dso_drv_acc_get_axes(pLsm6dso0, &accData) != 0)
   {
     PRINTF("[ERROR] Step 2: Reading acceleration error\n");
     goto _app_process_exit;
@@ -87,7 +87,7 @@ app_status_t app_process(void)
          (int32_t)accData.y_axis, (int32_t)accData.z_axis);
 
   /* LSM6DSO device 0: get the gyroscope value and print it */
-  if (lsm6dso_drv_gyro_getaxes(pLsm6dso0, &gyroData) != 0)
+  if (lsm6dso_drv_gyro_get_axes(pLsm6dso0, &gyroData) != 0)
   {
     PRINTF("[ERROR] Step 2: Reading gyroscope error\n");
     goto _app_process_exit;
