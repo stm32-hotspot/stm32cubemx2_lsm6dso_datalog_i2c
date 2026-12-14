@@ -82,7 +82,7 @@ No specific debug tips.
 
 ## __6. See Also__
 
-More information about LSM6DSO part driver can be found in the [LSM6DSO Part Driver](https://dev.st.com/stm32cube-docs/part-drivers-lsm6dso/1.2.0/en/index.html)
+More information about LSM6DSO part driver can be found in the [LSM6DSO Part Driver](https://dev.st.com/stm32cube-docs/part-drivers-lsm6dso/1.3.0/en/index.html)
 
 More information about the STM32 ecosystem can be found in the [STM32 MCU Developer Zone](https://www.st.com/content/st_com/en/stm32-mcu-developer-zone.html).
 
